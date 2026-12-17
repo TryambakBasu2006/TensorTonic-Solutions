@@ -1,0 +1,14 @@
+import numpy as np
+
+def matrix_transpose(A: list) -> np.ndarray:
+    """
+    Returns the transposed matrix as a NumPy array.
+    """
+    arr = np.array(A)
+    N, M = arr.shape
+    result = np.empty((M, N), dtype=arr.dtype)
+    
+    for i in range(N):
+        result[:, i] = arr[i, :]
+        
+    return result
